@@ -9,8 +9,7 @@ __pycache__/
 # Distribution / packaging
 .Python
 build/
-develop-eggs/
-dist/
+develop-eggs/ dist/
 downloads/
 eggs/
 .eggs/
@@ -216,3 +215,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local agent workspace
+workspace/
